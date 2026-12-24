@@ -1,1 +1,3 @@
-https://github.com/user-attachments/assets/07bd4162-a8df-4884-911a-ca86ec9a16e1
+I'm Filip Rybakov, an Applied Informatics student at UCM Trnava. I write backends in C# and .NET, and C++17 is my second language.
+
+Looking for a C# / .NET internship or part-time role.
